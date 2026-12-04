@@ -6,9 +6,20 @@ import wanderlustImage from "../../assets/images/wanderlust.png";
 import Vocal_Desk from "../../assets/images/VocalDesk.png";
 import ResumeBuilderImage from "../../assets/images/ResumeBuilder.png";
 import Healify from "../../assets/images/Healify.png";
+import Rozgar from "../../assets/images/Rozgar.png";
 
 
 const projects = [
+  {
+    title: "Rozgar AI",
+    description:
+      "An AI-powered smart home services platform where homeowners describe issues or upload photos for instant AI diagnosis and transparent repair quotes. Features a flat ₹200 labor fee model, interactive AI simulator, real-time dispatch, and verified local professionals.",
+    src: "Rozgar.png",
+    link: Rozgar,
+    color: "#fb923c",
+    githubLink: "https://github.com/Priyakumari0307/Rozgar",
+    liveLink: "https://website-orcin-nine-34.vercel.app/",
+  },
   {
     title: "Healify",
     description:
@@ -168,7 +179,7 @@ function Card({
           transform: `scale(var(--project-scale, 1))`,
           marginTop: "var(--project-margin, 0)",
         }}
-        className="relative -top-[25%] h-auto w-[90%] md:w-[85%] lg:w-[75%] xl:w-[65%] origin-top project-card"
+        className="relative -top-[25%] h-auto w-[92%] md:w-[88%] lg:w-[82%] xl:w-[75%] origin-top project-card"
         whileHover={{
           y: -8,
           transition: { duration: 0.3 },
@@ -176,20 +187,20 @@ function Card({
       >
         {/* Modern split card design */}
         <div className="w-full flex flex-col md:flex-row bg-zinc-900 rounded-2xl overflow-hidden shadow-xl">
-          {/* Image section - full width on mobile, 75% on desktop */}
-          <div className="w-full md:w-[75%] h-[250px] md:h-auto md:min-h-[400px] lg:min-h-[450px] relative overflow-hidden">
+          {/* Image section - full width on mobile, 72% on desktop */}
+          <div className="w-full md:w-[72%] h-[250px] md:h-auto md:min-h-[360px] lg:min-h-[420px] relative overflow-hidden bg-zinc-950 flex items-center justify-center p-2 md:p-3">
             <motion.img
               src={url}
               alt={title}
-              className="w-full h-full object-cover object-center"
+              className="w-full h-full object-contain object-center rounded-lg"
               initial={{ scale: 1 }}
-              whileHover={{ scale: 1.05 }}
+              whileHover={{ scale: 1.03 }}
               transition={{ duration: 0.4 }}
             />
 
             {/* Colored overlay on hover */}
             <motion.div
-              className="absolute inset-0"
+              className="absolute inset-0 pointer-events-none"
               style={{ backgroundColor: color, mixBlendMode: "overlay" }}
               initial={{ opacity: 0 }}
               whileHover={{ opacity: 0.3 }}
@@ -197,13 +208,13 @@ function Card({
             />
 
             {/* Project number */}
-            <div className="absolute top-4 left-4 md:top-6 md:left-6 bg-black/50 backdrop-blur-md text-white px-3 py-1 md:px-4 md:py-2 rounded-full text-xs md:text-sm font-medium">
+            <div className="absolute top-3 left-3 md:top-4 md:left-4 bg-black/60 backdrop-blur-md text-white px-3 py-1 md:px-4 md:py-1.5 rounded-full text-xs md:text-sm font-medium">
               Project {i + 1}
             </div>
           </div>
 
-          {/* Content section - full width on mobile, 35% on desktop */}
-          <div className="w-full md:w-[25%] p-6 md:p-8 lg:p-10 flex flex-col justify-between">
+          {/* Content section - full width on mobile, 28% on desktop */}
+          <div className="w-full md:w-[28%] p-6 md:p-7 lg:p-8 flex flex-col justify-between">
             <div>
               <div className="flex items-center gap-3 mb-4 md:mb-6">
                 <div
